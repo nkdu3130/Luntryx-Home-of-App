@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luntryx — Home of Apps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Luntryx <span>Home</span></div>
+  <nav>
+    <a href="#apps">Apps</a>
+    <a href="#sound-island">Sound Island</a>
+    <a href="#about">À propos</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Luntryx<br><em>Home of Apps</em></h1>
+  <p class="lead">
+    Petit espace où je range les applications que je construis.  
+    Pour l’instant il y a Sound Island, et d’autres qui arrivent.
+  </p>
+</section>
+
+<div class="container" id="apps">
+  <h2 class="section-title">Les applications</h2>
+  <p class="section-sub">Ce qui est déjà en ligne, et ce qui est encore en construction.</p>
+
+  <div class="app-grid">
+
+    <!-- Sound Island -->
+    <article class="app-card" id="sound-island">
+      <h3>
+        Sound Island
+        <span class="status">En ligne</span>
+      </h3>
+      <p class="tagline">Votre musique. Votre île.</p>
+      <p>
+        Un lecteur musical pour macOS qui transforme l’écoute en quelque chose de plus vivant.  
+        Une île 3D qui réagit au son, un égaliseur 10 bandes, des effets, des paroles synchronisées et des profils selon l’appareil.
+      </p>
+      <p>
+        L’interface reste discrète quand tu travailles, et devient plus spectaculaire dès que la musique commence.  
+        Gratuit, sans abonnement, natif et léger.
+      </p>
+      <a class="link" href="https://sound-island.lovable.app/" target="_blank" rel="noopener">Voir le site →</a>
+    </article>
+
+    <!-- Oculus Optimizer -->
+    <article class="app-card coming">
+      <h3>
+        Oculus Optimizer
+        <span class="status soon">Bientôt</span>
+      </h3>
+      <p class="tagline">Optimiseur pour Meta Quest</p>
+      <p>
+        Le site n’est pas encore prêt. L’application est presque finie, mais la page publique arrive un peu plus tard.
+      </p>
+      <p>
+        Objectif : aider à améliorer les performances et l’expérience sur les casques Oculus / Meta Quest.
+      </p>
+      <span class="link" style="color: var(--text-muted); cursor: default;">Site bientôt disponible</span>
+    </article>
+
+    <!-- Troisième app -->
+    <article class="app-card coming">
+      <h3>
+        Nouvelle app
+        <span class="status soon">En préparation</span>
+      </h3>
+      <p class="tagline">Le site arrive bientôt</p>
+      <p>
+        Une autre application est en cours. Le site sera ajouté ici dès qu’il sera en ligne.
+      </p>
+      <p>
+        Je la présenterai correctement une fois qu’elle sera prête.
+      </p>
+      <span class="link" style="color: var(--text-muted); cursor: default;">À venir</span>
+    </article>
+
+  </div>
+
+  <!-- Détails Sound Island -->
+  <div class="long-desc" id="about">
+    <h3>Un peu plus sur Sound Island</h3>
+    <p>
+      Sound Island est pensé comme un petit univers personnel autour de la musique sur Mac.  
+      Au lieu d’avoir juste une liste de titres et des boutons, l’application met en avant une île qui bouge et réagit selon ce que tu écoutes.
+    </p>
+    <p>
+      Tu peux régler finement le son avec un égaliseur à 10 bandes, choisir des préréglages (Neutre, Bass Boost, Voix, Rock, Électro), ou appliquer des effets en un clic : slowed, nightcore, réverbération, 8D, normalisation.
+    </p>
+    <ul>
+      <li>Paroles qui défilent en synchronisation avec la musique</li>
+      <li>Profils mémorisés selon l’appareil (casque, enceintes, sortie système)</li>
+      <li>Intros personnalisables en plein écran (glitch, zoom, messages, effets)</li>
+      <li>Intégration YouTube (connexion Google, playlists, recherche — certaines parties encore en construction)</li>
+      <li>Détection de BPM et de tonalité dans le lecteur</li>
+    </ul>
+    <p>
+      L’idée est que chaque ouverture de l’application puisse devenir un petit rituel d’entrée en musique, plutôt qu’un simple lancement de lecteur.  
+      La version Windows est prévue, mais pas encore disponible.
+    </p>
+    <p>
+      Si tu veux voir le site officiel et plus de détails :  
+      <a href="https://sound-island.lovable.app/" target="_blank" rel="noopener">sound-island.lovable.app</a>
+    </p>
+  </div>
+
+  <div class="features">
+    <h2 class="section-title">Ce que Sound Island propose concrètement</h2>
+    <div class="feature-list">
+      <div class="feature">
+        <strong>Île réactive</strong>
+        <span>Animation 3D qui réagit au son en temps réel.</span>
+      </div>
+      <div class="feature">
+        <strong>Égaliseur 10 bandes</strong>
+        <span>Réglages fins + préréglages pour différentes ambiances.</span>
+      </div>
+      <div class="feature">
+        <strong>Effets instantanés</strong>
+        <span>Slowed, nightcore, reverb, 8D, normalisation.</span>
+      </div>
+      <div class="feature">
+        <strong>Paroles synchronisées</strong>
+        <span>Les lyrics défilent au bon moment.</span>
+      </div>
+      <div class="feature">
+        <strong>Profils par appareil</strong>
+        <span>Tes réglages suivent ton casque ou tes enceintes.</span>
+      </div>
+      <div class="feature">
+        <strong>Intros custom</strong>
+        <span>Compose et exporte des séquences d’entrée.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Luntryx — Home of Apps · 2026<br>
+  Les applications sont construites progressivement. Certaines pages arriveront plus tard.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
